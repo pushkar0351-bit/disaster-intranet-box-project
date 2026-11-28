@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ResQBox OS — Disaster-Ready Offline Intranet in a Box
 
 A modern Next.js + React local web platform designed for a **Raspberry Pi portable offline information server**. When disasters or connectivity failures occur, citizens connect to the Raspberry Pi Wi-Fi hotspot (`ResQBox-Emergency-5G`) and access preloaded **Emergency, Healthcare, Agricultural, and Educational** resources completely offline.
@@ -29,3 +30,6 @@ On `/login`, you can click the **1-Click Demo Buttons** or sign in manually:
 - **Agricultural Advisory (`/dashboard/agriculture`)**: Post-disaster crop rescue planner, organic pest IPM recipes, and livestock manuals.
 - **Education & Quizzes (`/dashboard/education`)**: Offline Kiwix/NCERT study modules and a self-grading interactive mastery quiz.
 - **Pi Node Telemetry (`/dashboard/system`)**: Live hardware stats, citizen load simulator, and captive-portal emergency alert banner publisher.
+=======
+# disaster-intranet-box-project
+>>>>>>> 21ff7fa3ecab9cf09ef9bcdc8802ca5223463831
