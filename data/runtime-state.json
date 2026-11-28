@@ -1,0 +1,198 @@
+{
+  "users": [
+    {
+      "id": "usr-responder-1",
+      "name": "Dr. Aarav Sharma",
+      "email": "responder@resqbox.local",
+      "role": "responder",
+      "sector": "Sector 1 (Command Post)",
+      "passwordHash": "a36195a787632571fb8163b20730321d:63a636903ad7d4135bb7ea869894d379546650a4d15bcc764a2e5b3af45000b1d621ed1dad5e4d762ecb7de8de5eb597a464ac27d66a4d899d1c4ffef184845d",
+      "createdAt": "2026-11-25T15:01:19.429Z"
+    },
+    {
+      "id": "usr-citizen-1",
+      "name": "Meera Nair",
+      "email": "citizen@resqbox.local",
+      "role": "citizen",
+      "sector": "Sector 2 (Market Square)",
+      "passwordHash": "36aafabef52ae88379acae31bb383ecb:7aa4364859ce8a866fd0fa0688b3aa12de71d8ab2d76636677eab55d692f8553462d7f5e3af735ee2fef3705eb06dbc79fcfda50ce9e75ded08f80ca8595b772",
+      "createdAt": "2026-11-26T15:01:19.429Z"
+    }
+  ],
+  "sosRequests": [
+    {
+      "id": "SOS-1042",
+      "citizenName": "Ramesh Verma",
+      "sector": "Sector 4 (Riverbank)",
+      "category": "Rescue",
+      "severity": "Critical",
+      "description": "Water level rose 1.2m near Old Bridge Lane; 4 elderly residents stranded on 2nd floor.",
+      "peopleCount": 4,
+      "status": "Dispatched",
+      "createdAt": "2026-11-28T14:37:19.429Z"
+    },
+    {
+      "id": "SOS-1041",
+      "citizenName": "Anita Deshmukh",
+      "sector": "Sector 2 (Market Square)",
+      "category": "Medical",
+      "severity": "High",
+      "description": "Need insulin cold-pack refill and pediatric ORS at Community Auditorium relief wing.",
+      "peopleCount": 2,
+      "status": "Open",
+      "createdAt": "2026-11-28T14:09:19.429Z"
+    },
+    {
+      "id": "SOS-1039",
+      "citizenName": "Kishan Patel",
+      "sector": "Sector 3 (Agro Belt)",
+      "category": "Food & Water",
+      "severity": "Moderate",
+      "description": "35 villagers sheltered at KVK Barn need chlorine tablets and dry rations for evening.",
+      "peopleCount": 35,
+      "status": "Open",
+      "createdAt": "2026-11-28T13:11:19.429Z"
+    },
+    {
+      "id": "SOS-1036",
+      "citizenName": "Farah Siddiqui",
+      "sector": "Sector 1 (North Ridge)",
+      "category": "Power / Comms",
+      "severity": "Moderate",
+      "description": "Solar inverter trip at Ward B medical tent; spare 12V fuse requested.",
+      "peopleCount": 1,
+      "status": "Resolved",
+      "createdAt": "2026-11-28T11:51:19.429Z"
+    }
+  ],
+  "shelters": [
+    {
+      "id": "shelter-a",
+      "name": "Government Engineering College Hall A",
+      "sector": "Sector 4 (Riverbank)",
+      "capacity": 320,
+      "occupied": 246,
+      "powerBackup": "12-hour solar UPS",
+      "waterStatus": "Sufficient",
+      "medicalUnit": true
+    },
+    {
+      "id": "shelter-b",
+      "name": "Community Auditorium",
+      "sector": "Sector 2 (Market Square)",
+      "capacity": 180,
+      "occupied": 132,
+      "powerBackup": "8-hour battery bank",
+      "waterStatus": "Low",
+      "medicalUnit": true
+    },
+    {
+      "id": "shelter-c",
+      "name": "KVK Agro Training Barn",
+      "sector": "Sector 3 (Agro Belt)",
+      "capacity": 140,
+      "occupied": 41,
+      "powerBackup": "Solar backup",
+      "waterStatus": "Sufficient",
+      "medicalUnit": false
+    }
+  ],
+  "medicalSupplies": [
+    {
+      "id": "med-ors",
+      "name": "WHO ORS Sachets",
+      "category": "Hydration",
+      "quantity": 240,
+      "unit": "sachets",
+      "minThreshold": 50,
+      "coldChain": false
+    },
+    {
+      "id": "med-insulin",
+      "name": "Insulin Rapid Acting",
+      "category": "Emergency Medicine",
+      "quantity": 36,
+      "unit": "vials",
+      "minThreshold": 20,
+      "coldChain": true
+    },
+    {
+      "id": "med-tourniquet",
+      "name": "Combat Tourniquets",
+      "category": "Trauma",
+      "quantity": 48,
+      "unit": "units",
+      "minThreshold": 30,
+      "coldChain": false
+    },
+    {
+      "id": "med-iv",
+      "name": "IV Fluid Ringer Lactate",
+      "category": "Resuscitation",
+      "quantity": 72,
+      "unit": "bags",
+      "minThreshold": 40,
+      "coldChain": false
+    },
+    {
+      "id": "med-antivenom",
+      "name": "Polyvalent Anti-venom",
+      "category": "Toxicology",
+      "quantity": 12,
+      "unit": "doses",
+      "minThreshold": 8,
+      "coldChain": true
+    }
+  ],
+  "alert": {
+    "active": true,
+    "title": "FLASH FLOOD ADVISORY — RIVERBANK SECTOR 4",
+    "message": "Upstream spillway release active. Citizens near Sector 4 must relocate to Govt. Engineering College Hall A. Local Mesh SSID: ResQBox-Emergency-5G remains online 24/7.",
+    "severity": "warning",
+    "issuedAt": "2026-11-28T14:26:19.429Z",
+    "issuedBy": "Dr. Aarav Sharma (Node Admin)"
+  },
+  "ecoMode": false,
+  "simulatedClientsOffset": 0,
+  "resourceViews": {
+    "emerg-flood": 842,
+    "emerg-first-aid": 715,
+    "health-trauma": 1034,
+    "health-ors": 629,
+    "agri-rice": 487,
+    "agri-ipm": 356,
+    "edu-ncert": 1288,
+    "edu-network": 934
+  },
+  "activities": [
+    {
+      "id": "act-1",
+      "type": "sos",
+      "message": "Rescue boat team dispatched to SOS-1042 (Old Bridge Lane)",
+      "sector": "Sector 4",
+      "timestamp": "2026-11-28T14:49:19.429Z"
+    },
+    {
+      "id": "act-2",
+      "type": "download",
+      "message": "18 citizen phones synced WHO-FieldMed-Core.zim offline pack",
+      "sector": "Sector 2",
+      "timestamp": "2026-11-28T14:32:19.429Z"
+    },
+    {
+      "id": "act-3",
+      "type": "system",
+      "message": "Solar MPPT charge controller stabilized at 86% battery reserve",
+      "sector": "Pi Node-01",
+      "timestamp": "2026-11-28T14:14:19.429Z"
+    },
+    {
+      "id": "act-4",
+      "type": "auth",
+      "message": "Sector 3 Agro Volunteer logged in via local captive portal",
+      "sector": "Sector 3",
+      "timestamp": "2026-11-28T13:47:19.429Z"
+    }
+  ],
+  "bootTimeMs": 1795825999429
+}
